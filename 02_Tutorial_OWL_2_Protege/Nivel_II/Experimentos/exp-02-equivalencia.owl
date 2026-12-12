@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns="https://example.org/biblioteca/basico-ii/exp-02-equivalencia#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-02-equivalencia#livro01">
+    <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-02-equivalencia#LivroDigital"/>
+    <rdfs:label>livro01</rdfs:label>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-02-equivalencia#livro02">
+    <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-02-equivalencia#LivroEletronico"/>
+    <rdfs:label>livro02</rdfs:label>
+  </owl:NamedIndividual>
+  <owl:Ontology rdf:about="https://example.org/biblioteca/basico-ii/exp-02-equivalencia"/>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-02-equivalencia#LivroEletronico">
+    <rdfs:label>LivroEletronico</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-02-equivalencia#LivroDigital">
+    <rdfs:label>LivroDigital</rdfs:label>
+  </owl:Class>
+</rdf:RDF>

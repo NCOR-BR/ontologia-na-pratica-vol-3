@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns="https://example.org/biblioteca#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <owl:ObjectProperty rdf:about="https://example.org/biblioteca#possuiDocumento">
+    <rdfs:domain rdf:resource="https://example.org/biblioteca#Biblioteca"/>
+    <rdfs:range rdf:resource="https://example.org/biblioteca#Documento"/>
+  </owl:ObjectProperty>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca#biblioteca01">
+    <rdf:type rdf:resource="https://example.org/biblioteca#Biblioteca"/>
+    <possuiDocumento>
+      <owl:NamedIndividual rdf:about="https://example.org/biblioteca#livro01">
+        <rdf:type rdf:resource="https://example.org/biblioteca#Livro"/>
+        <temAutor rdf:resource="https://example.org/biblioteca#ana"/>
+        <publicadoPor rdf:resource="https://example.org/biblioteca#editora01"/>
+        <temTitulo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Introdução às ontologias</temTitulo>
+      </owl:NamedIndividual>
+    </possuiDocumento>
+    <possuiDocumento>
+      <owl:NamedIndividual rdf:about="https://example.org/biblioteca#artigo01">
+        <rdf:type rdf:resource="https://example.org/biblioteca#Artigo"/>
+        <temAutor rdf:resource="https://example.org/biblioteca#carlos"/>
+        <temTitulo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Representação do conhecimento</temTitulo>
+      </owl:NamedIndividual>
+    </possuiDocumento>
+  </owl:NamedIndividual>
+  <owl:DatatypeProperty rdf:about="https://example.org/biblioteca#temTitulo">
+    <rdfs:domain rdf:resource="https://example.org/biblioteca#Documento"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/biblioteca#publicadoPor">
+    <rdfs:domain rdf:resource="https://example.org/biblioteca#Documento"/>
+    <rdfs:range rdf:resource="https://example.org/biblioteca#Editora"/>
+  </owl:ObjectProperty>
+  <owl:Ontology rdf:about="https://example.org/biblioteca"/>
+  <owl:ObjectProperty rdf:about="https://example.org/biblioteca#temAutor">
+    <rdfs:domain rdf:resource="https://example.org/biblioteca#Documento"/>
+    <rdfs:range rdf:resource="https://example.org/biblioteca#Pessoa"/>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://example.org/biblioteca#Documento">
+    <rdfs:label xml:lang="pt-BR">Documento</rdfs:label>
+  </owl:Class>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca#carlos">
+    <rdf:type rdf:resource="https://example.org/biblioteca#Pessoa"/>
+  </owl:NamedIndividual>
+  <owl:Class rdf:about="https://example.org/biblioteca#Editora">
+    <rdfs:label xml:lang="pt-BR">Editora</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/biblioteca#Livro">
+    <rdfs:label xml:lang="pt-BR">Livro</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/biblioteca#Documento"/>
+    <rdfs:comment xml:lang="pt-BR">Classe utilizada para representar livros no exercício sobre bibliotecas.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/biblioteca#Pessoa">
+    <rdfs:label xml:lang="pt-BR">Pessoa</rdfs:label>
+  </owl:Class>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca#editora01">
+    <rdf:type rdf:resource="https://example.org/biblioteca#Editora"/>
+  </owl:NamedIndividual>
+  <owl:Class rdf:about="https://example.org/biblioteca#Artigo">
+    <rdfs:label xml:lang="pt-BR">Artigo</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/biblioteca#Documento"/>
+  </owl:Class>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca#ana">
+    <rdf:type rdf:resource="https://example.org/biblioteca#Pessoa"/>
+  </owl:NamedIndividual>
+  <owl:Class rdf:about="https://example.org/biblioteca#Biblioteca">
+    <rdfs:label xml:lang="pt-BR">Biblioteca</rdfs:label>
+  </owl:Class>
+</rdf:RDF>

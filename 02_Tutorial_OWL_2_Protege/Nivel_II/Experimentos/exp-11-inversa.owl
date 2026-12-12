@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns="https://example.org/biblioteca/basico-ii/exp-11-inversa#"
+>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-11-inversa#livro01">
+    <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-11-inversa#Livro"/>
+    <rdfs:label>livro01</rdfs:label>
+    <temAutor>
+      <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-11-inversa#ana">
+        <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-11-inversa#Pessoa"/>
+        <rdfs:label>ana</rdfs:label>
+      </owl:NamedIndividual>
+    </temAutor>
+  </owl:NamedIndividual>
+  <owl:Ontology rdf:about="https://example.org/biblioteca/basico-ii/exp-11-inversa"/>
+  <owl:ObjectProperty rdf:about="https://example.org/biblioteca/basico-ii/exp-11-inversa#temAutor">
+    <rdfs:label>temAutor</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/biblioteca/basico-ii/exp-11-inversa#autorDe">
+    <rdfs:label>autorDe</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-11-inversa#Pessoa">
+    <rdfs:label>Pessoa</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-11-inversa#Livro">
+    <rdfs:label>Livro</rdfs:label>
+  </owl:Class>
+</rdf:RDF>

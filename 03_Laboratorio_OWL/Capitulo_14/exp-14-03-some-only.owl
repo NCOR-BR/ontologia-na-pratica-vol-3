@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:lab="https://example.org/ontologia-na-pratica/laboratorio/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/DJ01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/Disjuntor"/>
+    <lab:localizadoEm rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/SE01"/>
+    <lab:numeroDeSerie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DJ-001</lab:numeroDeSerie>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/localizadoEm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/Destino01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/ChaveSeccionadoraConvencional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/EquipamentoDeManobraEletrica"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/numeroDeSerie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/ArtefatoMaterial"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/participaDeProcesso">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/ArtefatoMaterial"/>
+    <rdfs:range rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/Processo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/EntidadeComLocalizacaoRestrita">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="Nc0cfc51e6a4747f1b08fe77919a05ad2"/>
+    <rdfs:subClassOf rdf:nodeID="Nd37a23e1b69440118ebb26369c19d633"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/L01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/EntidadeComLocalizacaoRestrita"/>
+    <lab:localizadoEm rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/Destino01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/SubestacaoEletrica">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd37a23e1b69440118ebb26369c19d633">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/localizadoEm"/>
+    <owl:someValuesFrom rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/SubestacaoEletrica"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/ArtefatoMaterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/Processo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc0cfc51e6a4747f1b08fe77919a05ad2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/localizadoEm"/>
+    <owl:allValuesFrom rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/SubestacaoEletrica"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/Disjuntor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/EquipamentoDeManobraEletrica"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/EquipamentoEletrico"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/ArtefatoMaterial"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/DJ02">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/Disjuntor"/>
+    <lab:instaladoEm rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/SE01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/L02">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/EntidadeComLocalizacaoRestrita"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0e31cd7ec0e74592bb265756e34b79f8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NegativePropertyAssertion"/>
+    <owl:sourceIndividual rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/DJ01"/>
+    <owl:assertionProperty rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/localizadoEm"/>
+    <owl:targetIndividual rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/SE02"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/SE02">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/SubestacaoEletrica"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/Equipamento">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/EquipamentoDeManobraEletrica">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/Equipamento"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/SE01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/SubestacaoEletrica"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/instaladoEm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/ontologia-na-pratica/laboratorio/localizadoEm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/Processo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/ontologia-na-pratica/laboratorio/EquipamentoEletrico">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

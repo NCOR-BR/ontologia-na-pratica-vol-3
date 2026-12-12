@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://example.org/biblioteca/basico-ii/exp-18-anotacoes#Livro">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Livro</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/biblioteca/basico-ii/exp-18-anotacoes#Documento"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/biblioteca/basico-ii/exp-18-anotacoes#livro01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-18-anotacoes#Livro"/>
+    <rdfs:label>livro01</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/biblioteca/basico-ii/exp-18-anotacoes#temAutor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>temAutor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/biblioteca/basico-ii/exp-18-anotacoes#Documento">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Documento</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/biblioteca/basico-ii/exp-18-anotacoes#Pessoa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Pessoa</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/biblioteca/basico-ii/exp-18-anotacoes">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>

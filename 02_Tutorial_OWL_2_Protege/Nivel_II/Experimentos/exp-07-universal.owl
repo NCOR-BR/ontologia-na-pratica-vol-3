@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns="https://example.org/biblioteca/basico-ii/exp-07-universal#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-07-universal#ana">
+    <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-07-universal#Pessoa"/>
+    <rdfs:label>ana</rdfs:label>
+    <autorDe>
+      <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-07-universal#livro01">
+        <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-07-universal#Livro"/>
+        <rdfs:label>livro01</rdfs:label>
+      </owl:NamedIndividual>
+    </autorDe>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-07-universal#carlos">
+    <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-07-universal#AutorSomenteDeLivros"/>
+    <rdfs:label>carlos</rdfs:label>
+  </owl:NamedIndividual>
+  <owl:Ontology rdf:about="https://example.org/biblioteca/basico-ii/exp-07-universal"/>
+  <owl:ObjectProperty rdf:about="https://example.org/biblioteca/basico-ii/exp-07-universal#autorDe">
+    <rdfs:label>autorDe</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-07-universal#AutorSomenteDeLivros">
+    <rdfs:label>AutorSomenteDeLivros</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-07-universal#Livro">
+    <rdfs:label>Livro</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-07-universal#Pessoa">
+    <rdfs:label>Pessoa</rdfs:label>
+  </owl:Class>
+</rdf:RDF>

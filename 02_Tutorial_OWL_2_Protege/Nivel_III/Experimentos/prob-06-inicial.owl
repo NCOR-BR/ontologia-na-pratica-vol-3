@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns="https://example.org/basico-iii/prob-06#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://example.org/basico-iii/prob-06#emprestimo01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-06#Emprestimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5885974eb5b2446f94e3d2825730505b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nb36d394847a44c75ba2ecf66a392f808"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/basico-iii/prob-06#DocumentoCientifico">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:resource="https://example.org/basico-iii/prob-06#Documento"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/basico-iii/prob-06#exemplar01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-06#Exemplar"/>
+    <participaDeEmprestimo rdf:resource="https://example.org/basico-iii/prob-06#emprestimo01"/>
+    <participaDeEmprestimo rdf:resource="https://example.org/basico-iii/prob-06#emprestimo02"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/basico-iii/prob-06#emprestimo02">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-06#Emprestimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/basico-iii/prob-06">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/basico-iii/prob-06#documento01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-06#DocumentoCientifico"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8202b62822fa4ee896c30810fef27f8e">
+    <rdf:first rdf:nodeID="N802f2c60a5a44f46812ded336882c499"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N802f2c60a5a44f46812ded336882c499">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/basico-iii/prob-06#participaDeEmprestimo"/>
+    <owl:someValuesFrom rdf:resource="https://example.org/basico-iii/prob-06#Emprestimo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb36d394847a44c75ba2ecf66a392f808">
+    <rdf:first rdf:resource="https://example.org/basico-iii/prob-06#Exemplar"/>
+    <rdf:rest rdf:nodeID="N8202b62822fa4ee896c30810fef27f8e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/basico-iii/prob-06#participaDeEmprestimo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/basico-iii/prob-06#documento02">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-06#Documento"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/basico-iii/prob-06#Documento">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/basico-iii/prob-06#Exemplar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/basico-iii/prob-06#ExemplarEmprestado">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="N5885974eb5b2446f94e3d2825730505b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/basico-iii/prob-06#exemplar02">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-06#Exemplar"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/basico-iii/prob-06#Emprestimo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

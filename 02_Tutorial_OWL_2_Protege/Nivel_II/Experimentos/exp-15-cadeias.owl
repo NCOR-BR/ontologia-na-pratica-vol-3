@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns="https://example.org/biblioteca/basico-ii/exp-15-cadeias#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+>
+  <owl:ObjectProperty rdf:about="https://example.org/biblioteca/basico-ii/exp-15-cadeias#equipeExecuta">
+    <rdfs:label>equipeExecuta</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/biblioteca/basico-ii/exp-15-cadeias#participaIndiretamente">
+    <rdfs:label>participaIndiretamente</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/biblioteca/basico-ii/exp-15-cadeias#membroDe">
+    <rdfs:label>membroDe</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-15-cadeias#ana">
+    <rdfs:label>ana</rdfs:label>
+    <membroDe>
+      <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-15-cadeias#equipe01">
+        <rdfs:label>equipe01</rdfs:label>
+        <equipeExecuta rdf:resource="https://example.org/biblioteca/basico-ii/exp-15-cadeias#projeto01"/>
+      </owl:NamedIndividual>
+    </membroDe>
+  </owl:NamedIndividual>
+  <owl:Ontology rdf:about="https://example.org/biblioteca/basico-ii/exp-15-cadeias"/>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-15-cadeias#projeto01">
+    <rdfs:label>projeto01</rdfs:label>
+  </owl:NamedIndividual>
+</rdf:RDF>

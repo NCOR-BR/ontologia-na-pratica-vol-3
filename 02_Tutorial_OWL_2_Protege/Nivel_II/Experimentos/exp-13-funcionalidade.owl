@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns="https://example.org/biblioteca/basico-ii/exp-13-funcionalidade#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+>
+  <owl:Ontology rdf:about="https://example.org/biblioteca/basico-ii/exp-13-funcionalidade"/>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-13-funcionalidade#livro03">
+    <rdfs:label>livro03</rdfs:label>
+    <temRegistroTeste>
+      <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-13-funcionalidade#registro01">
+        <rdfs:label>registro01</rdfs:label>
+      </owl:NamedIndividual>
+    </temRegistroTeste>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-13-funcionalidade#livro01">
+    <rdfs:label>livro01</rdfs:label>
+    <temEditoraTeste>
+      <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-13-funcionalidade#editora01">
+        <rdfs:label>editora01</rdfs:label>
+      </owl:NamedIndividual>
+    </temEditoraTeste>
+    <temEditoraTeste>
+      <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-13-funcionalidade#editora02">
+        <rdfs:label>editora02</rdfs:label>
+      </owl:NamedIndividual>
+    </temEditoraTeste>
+  </owl:NamedIndividual>
+  <owl:ObjectProperty rdf:about="https://example.org/biblioteca/basico-ii/exp-13-funcionalidade#temRegistroTeste">
+    <rdfs:label>temRegistroTeste</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/biblioteca/basico-ii/exp-13-funcionalidade#temEditoraTeste">
+    <rdfs:label>temEditoraTeste</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-13-funcionalidade#livro02">
+    <rdfs:label>livro02</rdfs:label>
+    <temRegistroTeste rdf:resource="https://example.org/biblioteca/basico-ii/exp-13-funcionalidade#registro01"/>
+  </owl:NamedIndividual>
+</rdf:RDF>

@@ -1,0 +1,239 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/mauricioalmeida/ontologies/2026/10/untitled-ontology-152/"
+     xml:base="http://www.semanticweb.org/mauricioalmeida/ontologies/2026/10/untitled-ontology-152/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:obo="http://purl.obolibrary.org/obo/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:www="https://www.commoncoreontologies.org/"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:terms="http://purl.org/dc/terms/">
+    <owl:Ontology rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica">
+        <owl:versionIRI rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica/releases/0.1.0"/>
+        <owl:imports rdf:resource="https://www.commoncoreontologies.org/2026-08-13/FacilityOntology"/>
+        <owl:versionInfo>0.1.0</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000001 -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000001">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000030"/>
+        <rdfs:subClassOf rdf:resource="https://www.commoncoreontologies.org/ont00000995"/>
+        <rdfs:label xml:lang="pt-br">Equipamento de manobra elétrica</rdfs:label>
+        <skos:definition xml:lang="pt-br">Artefato material projetado para estabelecer, interromper ou modificar a configuração de caminhos de condução de corrente em circuitos elétricos.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000002 -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000002">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000001"/>
+        <rdfs:label xml:lang="pt-br">Disjuntor</rdfs:label>
+        <skos:definition xml:lang="pt-br">Equipamento de manobra elétrica projetado para estabelecer, conduzir e interromper correntes em condições normais de operação e para estabelecer, conduzir por um tempo especificado e interromper correntes em condições anormais especificadas, incluindo correntes de curto-circuito.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000003 -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000003">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000001"/>
+        <rdfs:label xml:lang="pt-br">Chave seccionadora convencional</rdfs:label>
+        <skos:definition xml:lang="pt-br">Equipamento de manobra elétrica projetado para proporcionar, na posição aberta, uma distância de isolamento conforme requisitos especificados e para abrir ou fechar circuitos apenas em condições nas quais a corrente interrompida ou estabelecida seja desprezível, ou não ocorra variação significativa da tensão entre seus terminais.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000004 -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000004">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000030"/>
+        <rdfs:subClassOf rdf:resource="https://www.commoncoreontologies.org/ont00000995"/>
+        <rdfs:label xml:lang="pt-br">Relé elétrico</rdfs:label>
+        <skos:definition xml:lang="pt-br">Artefato material projetado para monitorar condições elétricas ou receber sinais de comando e, em resposta, produzir sinais destinados ao controle de outros dispositivos ou circuitos.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000005 -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000005">
+        <rdfs:subClassOf rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000004"/>
+        <rdfs:label xml:lang="pt-br">Relé de proteção</rdfs:label>
+        <skos:definition xml:lang="pt-br">Relé elétrico projetado para detectar condições anormais ou potencialmente perigosas em um sistema elétrico e iniciar ações de controle apropriadas à proteção desse sistema.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000006 -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000006">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000015"/>
+        <rdfs:label>Episódio de atuação da proteção</rdfs:label>
+        <skos:definition xml:lang="pt-br">Processo de resposta de um sistema de proteção elétrica a uma condição de atuação identificada, constituído por atividades de proteção funcionalmente integradas.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000007 -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000007">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000015"/>
+        <rdfs:label xml:lang="pt-br">Detecção de condição de atuação</rdfs:label>
+        <skos:definition>Processo no qual é identificado que uma condição de um sistema elétrico satisfaz critérios especificados para o acionamento de uma resposta de proteção.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000008 -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000008">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000015"/>
+        <rdfs:label xml:lang="pt-br">Interrupção de corrente elétrica</rdfs:label>
+        <skos:definition xml:lang="pt-br">Processo de manobra elétrica que provoca a cessação efetiva da circulação de corrente em um caminho elétrico, nas condições de operação consideradas.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000009 -->
+
+    <owl:Class rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000009">
+        <rdfs:subClassOf rdf:resource="https://www.commoncoreontologies.org/ont00000192"/>
+        <rdfs:label xml:lang="pt-br">Subestação elétrica</rdfs:label>
+        <skos:definition xml:lang="pt-br">Instalação destinada à transformação, manobra, proteção ou controle de energia elétrica, constituída por um conjunto organizado de equipamentos e infraestrutura que desempenham essas funções em um sistema elétrico.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#DeteccaoEtapa_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#DeteccaoEtapa_01">
+        <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000007"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#Deteccao_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#Deteccao_01">
+        <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000007"/>
+        <obo:BFO_0000055 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#FuncaoProtecao-01"/>
+        <obo:BFO_0000057 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#Rele_01"/>
+        <obo:BFO_0000117 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#DeteccaoEtapa_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#Disjuntor_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#Disjuntor_01">
+        <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000002"/>
+        <obo:BFO_0000171 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#Substacao_01"/>
+        <obo:BFO_0000196 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#FuncaoDisjuntor_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#Episodio_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#Episodio_01">
+        <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000006"/>
+        <obo:BFO_0000117 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#Deteccao_01"/>
+        <obo:BFO_0000117 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#Interrupcao_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#FuncaoDisjuntor_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#FuncaoDisjuntor_01">
+        <rdf:type rdf:resource="https://www.commoncoreontologies.org/ont00000323"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#FuncaoIsolamento_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#FuncaoIsolamento_01">
+        <rdf:type rdf:resource="https://www.commoncoreontologies.org/ont00000323"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#FuncaoProtecao-01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#FuncaoProtecao-01">
+        <rdf:type rdf:resource="https://www.commoncoreontologies.org/ont00000323"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#Interrupcao_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#Interrupcao_01">
+        <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000008"/>
+        <obo:BFO_0000055 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#FuncaoDisjuntor_01"/>
+        <obo:BFO_0000057 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#Disjuntor_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#Rele_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#Rele_01">
+        <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000005"/>
+        <obo:BFO_0000171 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#Substacao_01"/>
+        <obo:BFO_0000196 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#FuncaoProtecao-01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#Seccionadora_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#Seccionadora_01">
+        <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000003"/>
+        <obo:BFO_0000171 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#Substacao_01"/>
+        <obo:BFO_0000196 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#FuncaoIsolamento_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica#Substacao_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica#Substacao_01">
+        <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000009"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

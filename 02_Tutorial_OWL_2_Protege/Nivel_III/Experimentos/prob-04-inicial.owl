@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns="https://example.org/basico-iii/prob-04#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+>
+  <owl:ObjectProperty rdf:about="https://example.org/basico-iii/prob-04#associadoAInstituicao"/>
+  <owl:Ontology rdf:about="https://example.org/basico-iii/prob-04"/>
+  <owl:ObjectProperty rdf:about="https://example.org/basico-iii/prob-04#cita"/>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-04#documento01">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-04#DocumentoCientifico"/>
+    <possuiAutor>
+      <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-04#autor01">
+        <rdf:type rdf:resource="https://example.org/basico-iii/prob-04#Pessoa"/>
+        <vinculadoA rdf:resource="https://example.org/basico-iii/prob-04#instituicao01"/>
+      </owl:NamedIndividual>
+    </possuiAutor>
+    <possuiAutor>
+      <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-04#autor02">
+        <rdf:type rdf:resource="https://example.org/basico-iii/prob-04#Pessoa"/>
+        <vinculadoA rdf:resource="https://example.org/basico-iii/prob-04#instituicao02"/>
+      </owl:NamedIndividual>
+    </possuiAutor>
+    <cita>
+      <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-04#documento02">
+        <rdf:type rdf:resource="https://example.org/basico-iii/prob-04#DocumentoCientifico"/>
+        <possuiAutor rdf:resource="https://example.org/basico-iii/prob-04#autor02"/>
+        <cita rdf:resource="https://example.org/basico-iii/prob-04#documento03"/>
+      </owl:NamedIndividual>
+    </cita>
+  </owl:NamedIndividual>
+  <owl:ObjectProperty rdf:about="https://example.org/basico-iii/prob-04#fazReferenciaA"/>
+  <owl:ObjectProperty rdf:about="https://example.org/basico-iii/prob-04#possuiAutor"/>
+  <owl:ObjectProperty rdf:about="https://example.org/basico-iii/prob-04#eAutorDe"/>
+  <owl:ObjectProperty rdf:about="https://example.org/basico-iii/prob-04#vinculadoA"/>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-04#Pessoa"/>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-04#instituicao02">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-04#InstituicaoPesquisa"/>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-04#autor03">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-04#Pessoa"/>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-04#documento03">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-04#DocumentoCientifico"/>
+    <possuiAutor rdf:resource="https://example.org/basico-iii/prob-04#autor03"/>
+  </owl:NamedIndividual>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-04#DocumentoCientifico"/>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-04#instituicao01">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-04#InstituicaoPesquisa"/>
+  </owl:NamedIndividual>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-04#InstituicaoPesquisa"/>
+</rdf:RDF>

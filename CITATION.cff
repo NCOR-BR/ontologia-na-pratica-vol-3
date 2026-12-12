@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite estes materiais complementares utilizando o DOI da versão."
+title: "Ontologia na prática: materiais complementares digitais da metodologia PRONTO 2.0"
+type: dataset
+authors:
+  - family-names: Almeida
+    given-names: Mauricio Barcellos
+    affiliation: Universidade Federal de Minas Gerais
+version: "1.0"
+doi: 10.5281/zenodo.25123736

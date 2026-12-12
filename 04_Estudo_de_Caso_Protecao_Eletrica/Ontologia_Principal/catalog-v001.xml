@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog" prefer="public">
+  <uri name="http://purl.obolibrary.org/obo/bfo.owl" uri="../Dependencias_BFO_CCO/bfo-core.ttl" />
+  <uri name="http://purl.obolibrary.org/obo/bfo/2020/bfo-core.ttl" uri="../Dependencias_BFO_CCO/bfo-core.ttl" />
+  <uri name="https://example.org/ontologia-na-pratica/protecao-eletrica" uri="../Ontologia_Principal/protecao-eletrica-0.1.0.owl" />
+  <uri name="https://example.org/ontologia-na-pratica/protecao-eletrica/releases/0.1.0" uri="../Ontologia_Principal/protecao-eletrica-0.1.0.owl" />
+  <uri name="https://www.commoncoreontologies.org/2026-08-13/ArtifactOntology" uri="../Dependencias_BFO_CCO/ArtifactOntology.ttl" />
+  <uri name="https://www.commoncoreontologies.org/2026-08-13/ExtendedRelationOntology" uri="../Dependencias_BFO_CCO/ExtendedRelationOntology.ttl" />
+  <uri name="https://www.commoncoreontologies.org/2026-08-13/FacilityOntology" uri="../Dependencias_BFO_CCO/FacilityOntology.ttl" />
+  <uri name="https://www.commoncoreontologies.org/2026-08-13/GeospatialOntology" uri="../Dependencias_BFO_CCO/GeospatialOntology.ttl" />
+  <uri name="https://www.commoncoreontologies.org/2026-08-13/InformationEntityOntology" uri="../Dependencias_BFO_CCO/InformationEntityOntology.ttl" />
+  <uri name="https://www.commoncoreontologies.org/2026-08-13/TimeOntology" uri="../Dependencias_BFO_CCO/TimeOntology.ttl" />
+  <uri name="https://www.commoncoreontologies.org/ArtifactOntology" uri="../Dependencias_BFO_CCO/ArtifactOntology.ttl" />
+  <uri name="https://www.commoncoreontologies.org/ExtendedRelationOntology" uri="../Dependencias_BFO_CCO/ExtendedRelationOntology.ttl" />
+  <uri name="https://www.commoncoreontologies.org/FacilityOntology" uri="../Dependencias_BFO_CCO/FacilityOntology.ttl" />
+  <uri name="https://www.commoncoreontologies.org/GeospatialOntology" uri="../Dependencias_BFO_CCO/GeospatialOntology.ttl" />
+  <uri name="https://www.commoncoreontologies.org/InformationEntityOntology" uri="../Dependencias_BFO_CCO/InformationEntityOntology.ttl" />
+  <uri name="https://www.commoncoreontologies.org/TimeOntology" uri="../Dependencias_BFO_CCO/TimeOntology.ttl" />
+</catalog>

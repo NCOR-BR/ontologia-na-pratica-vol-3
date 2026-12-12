@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns="https://example.org/biblioteca/basico-ii/exp-08-valor#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-08-valor#LivroDaEditora01">
+    <rdfs:label>LivroDaEditora01</rdfs:label>
+  </owl:Class>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-08-valor#livro01">
+    <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-08-valor#Livro"/>
+    <rdfs:label>livro01</rdfs:label>
+    <publicadoPor>
+      <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-08-valor#editora01">
+        <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-08-valor#Editora"/>
+        <rdfs:label>editora01</rdfs:label>
+      </owl:NamedIndividual>
+    </publicadoPor>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-08-valor#livro03">
+    <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-08-valor#Livro"/>
+    <rdfs:label>livro03</rdfs:label>
+    <publicadoPor>
+      <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-08-valor#editora02">
+        <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-08-valor#Editora"/>
+        <rdfs:label>editora02</rdfs:label>
+      </owl:NamedIndividual>
+    </publicadoPor>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-08-valor#livro02">
+    <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-08-valor#Livro"/>
+    <rdfs:label>livro02</rdfs:label>
+    <publicadoPor rdf:resource="https://example.org/biblioteca/basico-ii/exp-08-valor#editora01"/>
+  </owl:NamedIndividual>
+  <owl:ObjectProperty rdf:about="https://example.org/biblioteca/basico-ii/exp-08-valor#publicadoPor">
+    <rdfs:label>publicadoPor</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Ontology rdf:about="https://example.org/biblioteca/basico-ii/exp-08-valor"/>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-08-valor#Editora">
+    <rdfs:label>Editora</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-08-valor#Livro">
+    <rdfs:label>Livro</rdfs:label>
+  </owl:Class>
+</rdf:RDF>

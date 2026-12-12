@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns="https://example.org/basico-iii/prob-05#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-05#emprestimo02">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-05#Emprestimo"/>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-05#emprestimo03">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-05#Emprestimo"/>
+    <possuiExemplar>
+      <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-05#exemplar02">
+        <rdf:type rdf:resource="https://example.org/basico-iii/prob-05#Exemplar"/>
+      </owl:NamedIndividual>
+    </possuiExemplar>
+    <possuiExemplar>
+      <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-05#exemplar03">
+        <rdf:type rdf:resource="https://example.org/basico-iii/prob-05#Exemplar"/>
+      </owl:NamedIndividual>
+    </possuiExemplar>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-05#emprestimo01">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-05#Emprestimo"/>
+    <possuiExemplar>
+      <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-05#exemplar01">
+        <rdf:type rdf:resource="https://example.org/basico-iii/prob-05#Exemplar"/>
+      </owl:NamedIndividual>
+    </possuiExemplar>
+  </owl:NamedIndividual>
+  <owl:Ontology rdf:about="https://example.org/basico-iii/prob-05"/>
+  <owl:ObjectProperty rdf:about="https://example.org/basico-iii/prob-05#possuiExemplar"/>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-05#Exemplar"/>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-05#Emprestimo"/>
+</rdf:RDF>

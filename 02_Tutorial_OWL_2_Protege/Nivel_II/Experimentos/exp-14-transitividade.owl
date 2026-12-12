@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns="https://example.org/biblioteca/basico-ii/exp-14-transitividade#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+>
+  <owl:ObjectProperty rdf:about="https://example.org/biblioteca/basico-ii/exp-14-transitividade#parteDe">
+    <rdfs:label>parteDe</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-14-transitividade#pagina01">
+    <rdfs:label>pagina01</rdfs:label>
+    <parteDe>
+      <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-14-transitividade#capitulo01">
+        <rdfs:label>capitulo01</rdfs:label>
+        <parteDe rdf:resource="https://example.org/biblioteca/basico-ii/exp-14-transitividade#livro01"/>
+      </owl:NamedIndividual>
+    </parteDe>
+  </owl:NamedIndividual>
+  <owl:Ontology rdf:about="https://example.org/biblioteca/basico-ii/exp-14-transitividade"/>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-14-transitividade#livro01">
+    <rdfs:label>livro01</rdfs:label>
+  </owl:NamedIndividual>
+</rdf:RDF>

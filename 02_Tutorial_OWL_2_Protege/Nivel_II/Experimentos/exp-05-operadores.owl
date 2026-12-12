@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns="https://example.org/biblioteca/basico-ii/exp-05-operadores#"
+>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-05-operadores#item01">
+    <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-05-operadores#Livro"/>
+    <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-05-operadores#DocumentoDigital"/>
+    <rdfs:label>item01</rdfs:label>
+  </owl:NamedIndividual>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-05-operadores#LivroOuDocumentoDigital">
+    <rdfs:label>LivroOuDocumentoDigital</rdfs:label>
+  </owl:Class>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-05-operadores#item02">
+    <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-05-operadores#Livro"/>
+    <rdfs:label>item02</rdfs:label>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-05-operadores#item03">
+    <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-05-operadores#DocumentoDigital"/>
+    <rdfs:label>item03</rdfs:label>
+  </owl:NamedIndividual>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-05-operadores#NaoDigital">
+    <rdfs:label>NaoDigital</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-05-operadores#LivroDigital">
+    <rdfs:label>LivroDigital</rdfs:label>
+  </owl:Class>
+  <owl:Ontology rdf:about="https://example.org/biblioteca/basico-ii/exp-05-operadores"/>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-05-operadores#DocumentoDigital">
+    <rdfs:label>DocumentoDigital</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-05-operadores#Livro">
+    <rdfs:label>Livro</rdfs:label>
+  </owl:Class>
+</rdf:RDF>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns="https://example.org/biblioteca/basico-ii/exp-01-hierarquia#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-01-hierarquia#Documento">
+    <rdfs:label>Documento</rdfs:label>
+  </owl:Class>
+  <owl:Ontology rdf:about="https://example.org/biblioteca/basico-ii/exp-01-hierarquia"/>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-01-hierarquia#livro01">
+    <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-01-hierarquia#Livro"/>
+    <rdfs:label>livro01</rdfs:label>
+  </owl:NamedIndividual>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-01-hierarquia#Livro">
+    <rdfs:label>Livro</rdfs:label>
+  </owl:Class>
+</rdf:RDF>

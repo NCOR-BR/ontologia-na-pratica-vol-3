@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns="https://example.org/biblioteca/basico-ii/exp-09-cardinalidade#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-09-cardinalidade#livro01">
+    <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-09-cardinalidade#Livro"/>
+    <rdfs:label>livro01</rdfs:label>
+    <temAutor>
+      <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-09-cardinalidade#ana">
+        <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-09-cardinalidade#Pessoa"/>
+        <rdfs:label>ana</rdfs:label>
+      </owl:NamedIndividual>
+    </temAutor>
+    <temAutor>
+      <owl:NamedIndividual rdf:about="https://example.org/biblioteca/basico-ii/exp-09-cardinalidade#carlos">
+        <rdf:type rdf:resource="https://example.org/biblioteca/basico-ii/exp-09-cardinalidade#Pessoa"/>
+        <rdfs:label>carlos</rdfs:label>
+      </owl:NamedIndividual>
+    </temAutor>
+  </owl:NamedIndividual>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-09-cardinalidade#LivroComNoMaximoUmAutor">
+    <rdfs:label>LivroComNoMaximoUmAutor</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://example.org/biblioteca/basico-ii/exp-09-cardinalidade#temAutor">
+    <rdfs:label>temAutor</rdfs:label>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-09-cardinalidade#LivroComExatamenteDoisAutores">
+    <rdfs:label>LivroComExatamenteDoisAutores</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-09-cardinalidade#LivroComMultiplosAutores">
+    <rdfs:label>LivroComMultiplosAutores</rdfs:label>
+  </owl:Class>
+  <owl:Ontology rdf:about="https://example.org/biblioteca/basico-ii/exp-09-cardinalidade"/>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-09-cardinalidade#Pessoa">
+    <rdfs:label>Pessoa</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/biblioteca/basico-ii/exp-09-cardinalidade#Livro">
+    <rdfs:label>Livro</rdfs:label>
+  </owl:Class>
+</rdf:RDF>

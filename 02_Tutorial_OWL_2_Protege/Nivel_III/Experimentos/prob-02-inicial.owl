@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns="https://example.org/basico-iii/prob-02#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+>
+  <owl:ObjectProperty rdf:about="https://example.org/basico-iii/prob-02#possuiEmprestimo"/>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-02#Emprestimo"/>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-02#usuario02">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-02#Usuario"/>
+    <possuiEmprestimo>
+      <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-02#emprestimo02">
+        <rdf:type rdf:resource="https://example.org/basico-iii/prob-02#EmprestimoEmAtraso"/>
+      </owl:NamedIndividual>
+    </possuiEmprestimo>
+  </owl:NamedIndividual>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-02#UsuarioComEmprestimosRegulares"/>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-02#usuario03">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-02#Usuario"/>
+    <possuiEmprestimo>
+      <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-02#emprestimo03">
+        <rdf:type rdf:resource="https://example.org/basico-iii/prob-02#EmprestimoRegular"/>
+      </owl:NamedIndividual>
+    </possuiEmprestimo>
+    <possuiEmprestimo>
+      <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-02#emprestimo04">
+        <rdf:type rdf:resource="https://example.org/basico-iii/prob-02#EmprestimoRegular"/>
+      </owl:NamedIndividual>
+    </possuiEmprestimo>
+  </owl:NamedIndividual>
+  <owl:Ontology rdf:about="https://example.org/basico-iii/prob-02"/>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-02#usuario04">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-02#Usuario"/>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-02#usuario01">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-02#Usuario"/>
+    <possuiEmprestimo>
+      <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-02#emprestimo01">
+        <rdf:type rdf:resource="https://example.org/basico-iii/prob-02#EmprestimoRegular"/>
+      </owl:NamedIndividual>
+    </possuiEmprestimo>
+  </owl:NamedIndividual>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-02#UsuarioComEmprestimo"/>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-02#UsuarioComAtraso"/>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-02#Usuario"/>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-02#EmprestimoEmAtraso"/>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-02#EmprestimoRegular"/>
+</rdf:RDF>

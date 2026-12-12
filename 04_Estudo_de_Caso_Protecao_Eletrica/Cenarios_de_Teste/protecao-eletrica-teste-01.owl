@@ -1,0 +1,134 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/mauricioalmeida/ontologies/2026/10/untitled-ontology-153/"
+     xml:base="http://www.semanticweb.org/mauricioalmeida/ontologies/2026/10/untitled-ontology-153/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:obo="http://purl.obolibrary.org/obo/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:www="https://www.commoncoreontologies.org/"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:terms="http://purl.org/dc/terms/">
+    <owl:Ontology rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01">
+        <owl:imports rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica/releases/0.1.0"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#DeteccaoEtapa_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#DeteccaoEtapa_01">
+        <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000007"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Deteccao_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Deteccao_01">
+        <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000007"/>
+        <obo:BFO_0000055 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#FuncaoProtecao_01"/>
+        <obo:BFO_0000057 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Rele_01"/>
+        <obo:BFO_0000117 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#DeteccaoEtapa_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Disjuntor_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Disjuntor_01">
+        <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000002"/>
+        <obo:BFO_0000171 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Subestacao_01"/>
+        <obo:BFO_0000196 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#FuncaoDisjuntor_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Episodio_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Episodio_01">
+        <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000006"/>
+        <obo:BFO_0000117 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Deteccao_01"/>
+        <obo:BFO_0000117 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Interrupcao_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#FuncaoDisjuntor_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#FuncaoDisjuntor_01">
+        <rdf:type rdf:resource="https://www.commoncoreontologies.org/ont00000323"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#FuncaoIsolamento_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#FuncaoIsolamento_01">
+        <rdf:type rdf:resource="https://www.commoncoreontologies.org/ont00000323"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#FuncaoProtecao_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#FuncaoProtecao_01">
+        <rdf:type rdf:resource="https://www.commoncoreontologies.org/ont00000323"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Interrupcao_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Interrupcao_01">
+        <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000008"/>
+        <obo:BFO_0000055 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#FuncaoDisjuntor_01"/>
+        <obo:BFO_0000057 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Disjuntor_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Rele_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Rele_01">
+        <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000005"/>
+        <obo:BFO_0000171 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Subestacao_01"/>
+        <obo:BFO_0000196 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#FuncaoProtecao_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Seccionadora_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Seccionadora_01">
+        <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000003"/>
+        <obo:BFO_0000171 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Subestacao_01"/>
+        <obo:BFO_0000196 rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#FuncaoIsolamento_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Subestacao_01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/ontologia-na-pratica/protecao-eletrica/testes/cenario-01#Subestacao_01">
+        <rdf:type rdf:resource="https://example.org/ontologia-na-pratica/protecao-eletrica#ONP_000009"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

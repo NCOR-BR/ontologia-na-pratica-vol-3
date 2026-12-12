@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns="https://example.org/basico-iii/prob-01#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-01#documento01">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-01#Documento"/>
+    <possuiRestricaoAcesso>
+      <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-01#restricao01">
+        <rdf:type rdf:resource="https://example.org/basico-iii/prob-01#RestricaoAcesso"/>
+      </owl:NamedIndividual>
+    </possuiRestricaoAcesso>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-01#tese01">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-01#Tese"/>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-01#exemplar01">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-01#ExemplarFisico"/>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-01#livro01">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-01#Livro"/>
+  </owl:NamedIndividual>
+  <owl:Ontology rdf:about="https://example.org/basico-iii/prob-01"/>
+  <owl:NamedIndividual rdf:about="https://example.org/basico-iii/prob-01#documento02">
+    <rdf:type rdf:resource="https://example.org/basico-iii/prob-01#DocumentoAcessoRestrito"/>
+  </owl:NamedIndividual>
+  <owl:ObjectProperty rdf:about="https://example.org/basico-iii/prob-01#possuiRestricaoAcesso"/>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-01#RestricaoAcesso"/>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-01#Livro"/>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-01#Tese"/>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-01#Documento"/>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-01#DocumentoAcessoRestrito"/>
+  <owl:Class rdf:about="https://example.org/basico-iii/prob-01#ExemplarFisico"/>
+</rdf:RDF>

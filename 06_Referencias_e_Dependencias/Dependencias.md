@@ -1,0 +1,16 @@
+# Dependências e licenças
+Protégé 5.6.9, HermiT 1.4.3, ELK 0.6.0, Widoco 1.4. Obtenha software junto às fontes oficiais. BFO Core: https://github.com/BFO-ontology/BFO-2020/releases (CC BY 4.0); CCO 2.2: https://github.com/CommonCoreOntology/CommonCoreOntologies (BSD-3-Clause, CUBRC). Os sete TTL foram confrontados com os objetos Git das versões oficiais BFO 2020 (release-2024-01-29) e CCO v2.2 (versionIRI de 2026-08-13), com coincidência dos sete identificadores de blob calculados localmente. As duas cópias locais de cada módulo são idênticas. Preservar os arquivos e os catálogos, sem atualização automática. Os avisos e textos de licença BFO/CCO foram incorporados: consulte AVISOS_DE_LICENCA_E_ATRIBUICAO.md e os respectivos arquivos LICENCA_*.txt. O autor confirmou as declarações de titularidade, autorizações, capturas e ausência de impedimento contratual conhecido em PV7-05. Widoco HTML e bibliotecas incorporadas não incluídos por pendência de licenças; use o roteiro de geração.
+
+## Proveniência das dependências fixadas
+
+BFO: etiqueta release-2024-01-29, commit 044490fc5100ffed6df7d4d15cbc167698b6fdee; CCO: etiqueta v2.2, commit 0bc7d33e1bc09fd4693366119ab4e03cb0340042. Verificação em 12/12/2026.
+
+| Arquivo | Bytes | Git blob SHA-1 | SHA-256 local | Origem |
+|---|---:|---|---|---|
+| ArtifactOntology.ttl | 337497 | `c514062e2fbc0d79a38e3f3fd23af4a6b45e69e6` | `5819319a6a8fee4c219a9f35a9ec03f36fdf68f6d400accfc3cba67a7661d3f9` | [fonte oficial](https://github.com/CommonCoreOntology/CommonCoreOntologies/blob/v2.2/src/cco-modules/ArtifactOntology.ttl) |
+| ExtendedRelationOntology.ttl | 44343 | `d34a9e5f38f6a862f1c454e8b1c78c9367239ba7` | `280026a63fb7ea85e8d8f03274bef2f5521d6a9208e17bc9117c1c4b9a660aea` | [fonte oficial](https://github.com/CommonCoreOntology/CommonCoreOntologies/blob/v2.2/src/cco-modules/ExtendedRelationOntology.ttl) |
+| FacilityOntology.ttl | 53094 | `cb17d738f61dbea6f015f565fdf267be6543dbe5` | `e1d04c08ca58f28122dfc4c81b83442172c95fe9c4e2697f793797ddb1cf49bd` | [fonte oficial](https://github.com/CommonCoreOntology/CommonCoreOntologies/blob/v2.2/src/cco-modules/FacilityOntology.ttl) |
+| GeospatialOntology.ttl | 47208 | `5daf54ac4b33f2bdb1c2ce49fb6f8b3353482246` | `ab1208db13c8a3f718afa6b9bc8005b2c08a55829c705781f466722fe8a7809b` | [fonte oficial](https://github.com/CommonCoreOntology/CommonCoreOntologies/blob/v2.2/src/cco-modules/GeospatialOntology.ttl) |
+| InformationEntityOntology.ttl | 167252 | `380cb68fdfd8c8cdccd9fcf6d04dea1e54a34773` | `294f81969d05af6d941625e08636d7f1289a1e36908aae22ca48d6176417571b` | [fonte oficial](https://github.com/CommonCoreOntology/CommonCoreOntologies/blob/v2.2/src/cco-modules/InformationEntityOntology.ttl) |
+| TimeOntology.ttl | 44357 | `7f68d2b871be53eb3efe2faf179c8710355a27a7` | `e7153579558648934b5d1576bc986b8db4f2d250bbe41932d9802fad7ab2a92e` | [fonte oficial](https://github.com/CommonCoreOntology/CommonCoreOntologies/blob/v2.2/src/cco-modules/TimeOntology.ttl) |
+| bfo-core.ttl | 108100 | `768c070a9075613f157be0811028ade83d318891` | `6944e2c96a0d8709dc15ae5364792019e208061eda3f32311af4f3b8d8443a3b` | [fonte oficial](https://github.com/BFO-ontology/BFO-2020/blob/release-2024-01-29/src/owl/bfo-core.ttl) |
