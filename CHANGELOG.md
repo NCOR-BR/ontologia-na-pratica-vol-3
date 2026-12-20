@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## 1.1 — ampliação dos instrumentos CVO e PVE (20/12/2026)
+- CVO v2.0: roteiro metodológico D1–D5, sete instrumentos editáveis e campos de testes e regressão.
+- PVE v2.0: sete capítulos, seis instrumentos editáveis e exemplos didáticos de proteção elétrica, sem resultados de entrevistas.
+- Os instrumentos v2.0 substituem os modelos resumidos v1.0. Nenhum arquivo OWL, pacote temático, gabarito ou resultado de validação foi alterado.
+
 ## 1.0 — edição inicial dos materiais digitais
 - Seis instrumentos metodológicos; tutorial em quatro níveis (42 unidades, 33 OWL e cinco complementos); três pacotes temáticos.
 - R8: estados de diagnóstico e correção conferidos pelo autor; dependências BFO/CCO fixadas.

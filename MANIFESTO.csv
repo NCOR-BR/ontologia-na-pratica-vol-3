@@ -3,8 +3,8 @@
 01_Recursos_Metodologicos/Avaliacao_de_Definicoes/Ficha_Avaliacao_Definicoes_PRONTO_2_0_v2.1.docx,3a8904a3a03301dd5a0ad4cb05b61e202ceef9def9e3cd76b94f8f624889c90b,38171,CC BY 4.0 para conteúdo autoral autorizado; exclui terceiros
 01_Recursos_Metodologicos/Compromissos_Ontologicos/Relatorio_Compromissos_Ontologicos_Modelo_PRONTO_2_0_v1.0.docx,5de833011fd0aaf9ccfdf8556f176e3a5f1a864072a82e90f8d6206c253a61c2,38455,CC BY 4.0 para conteúdo autoral autorizado; exclui terceiros
 01_Recursos_Metodologicos/Matriz_PRONTO/Matriz_PRONTO_2_0_Leitor_v1.2.xlsx,22c9effeea15081d56c2d6b3034cdcd651e1f577903d6529a77e0f18a1c07398,13939,CC BY 4.0 para conteúdo autoral autorizado; exclui terceiros
-01_Recursos_Metodologicos/Validacao_Ontologica/CVO_Modelo_Generico_PRONTO_2_0_v1.0.docx,33ad9cad4bb03faa6b2e49d6a91f42a2cd080aff03e40490dc1a8b5b941af0d2,39004,CC BY 4.0 para conteúdo autoral autorizado; exclui terceiros
-01_Recursos_Metodologicos/Validacao_por_Especialistas/PVE_Modelo_Generico_PRONTO_2_0_v1.0.docx,b65ae55bc4f04f828dee53870ab42dbd549ddbb796576f59b4cacbd12832b050,38433,CC BY 4.0 para conteúdo autoral autorizado; exclui terceiros
+01_Recursos_Metodologicos/Validacao_Ontologica/CVO_Modelo_Generico_PRONTO_2_0_v2.0.docx,ac0975b973fef84e248880a6630ff1d1f4c0f84578166255e4d887ee5084cba3,48083,CC BY 4.0 para conteúdo autoral autorizado; exclui terceiros
+01_Recursos_Metodologicos/Validacao_por_Especialistas/PVE_Modelo_Generico_PRONTO_2_0_v2.0.docx,7ea45ca76499bf3f98daba8cac48bdd55ba47a25a4b83ef1b9812da9cdb69921,49965,CC BY 4.0 para conteúdo autoral autorizado; exclui terceiros
 02_Tutorial_OWL_2_Protege/Complementos_Operacionais/LEIA-ME.md,a4f9b281d8411d113db5258dcda151c80718b76c6f4f92f8f510c104cddf7a10,4117,CC BY 4.0 para conteúdo autoral autorizado; exclui terceiros
 02_Tutorial_OWL_2_Protege/Nivel_I/Basico_I_Biblioteca.owl,064d73e84a85d361bf5b4d78f8b5068bb1630184688c9b832c07530cb7b3757c,4001,CC BY 4.0 para contribuição autoral; dependências e componentes de terceiros sob licenças próprias
 02_Tutorial_OWL_2_Protege/Nivel_I/Basico_I_Tutorial.pdf,43f5d1e040a08ae96b2d7c15f625046f27aad9f84cd2f2eb0b2f2beb73edb16e,1920690,CC BY 4.0 para conteúdo autoral; exclui capturas/interfaces e outros elementos de terceiros
@@ -164,8 +164,8 @@
 06_Referencias_e_Dependencias/LICENCA_CCO_BSD-3-Clause.txt,a6c147ea8179804f1be032d5340ce77a363fad110ac3fe709592771f7ba13245,1497,Texto integral BSD-3-Clause; fonte CCO v2.2
 06_Referencias_e_Dependencias/LICENCA_PROTEGE_BSD-2-Clause.txt,413fc8ed2dcc1c4182bc60f915dacd74f33e3444750b6f1c7fca38a31d303aa8,1674,Texto integral BSD-2-Clause do Protégé 5.6.9; atribuição de interface
 06_Referencias_e_Dependencias/Referencias_de_Apoio_Digital.md,bcbb407534ab016e67f1a1338bb63bea21f7113eefb662f9992db1296c7cc8ef,855,CC BY 4.0 para conteúdo autoral autorizado; exclui terceiros
-CHANGELOG.md,ba5abce7592bd7c32214cd18968188deeeda2631efc3a5982bdde35fd4ff779d,447,CC BY 4.0 para conteúdo autoral autorizado; terceiros excluídos
-CITATION.cff,be6e9a0059a0ac33f5910195e45f542fa927fc0c5589660c7d36f49044ee0b97,370,CC BY 4.0 para conteúdo autoral autorizado; terceiros excluídos
+CHANGELOG.md,09bb0a0f98c76d78edef0f40f72d49459260e794ec4ed6196a636170a1769fc4,902,CC BY 4.0 para conteúdo autoral autorizado; terceiros excluídos
+CITATION.cff,4eccda130045f2a8027efc990b3787cc0067e254cbab3654919b8bcdc261f6f1,399,CC BY 4.0 para conteúdo autoral autorizado; terceiros excluídos
 Guia_do_Leitor_v1.2.md,79b464e7e02ce22c761edd735c2d6aa7d2ff3bd769e502067e7eb084c908252a,3725,CC BY 4.0 para conteúdo autoral autorizado; terceiros excluídos
 Guia_do_Leitor_v1.2.pdf,06354c06001e0c0c6fe69541a4ace6dfd0e28b74d6170f47f2e3bf7bd13c86a8,40087,CC BY 4.0 para conteúdo autoral autorizado; terceiros excluídos
-README.md,844a4749dc873566da797549453d87a0c3af33c3904785dc98074073b297bc0e,907,CC BY 4.0 para conteúdo autoral autorizado; terceiros excluídos
+README.md,cf972a5fb81e881b622303d45c5efdd8ae4150a8c266022868ca1980a8f228e7,1656,CC BY 4.0 para conteúdo autoral autorizado; terceiros excluídos
