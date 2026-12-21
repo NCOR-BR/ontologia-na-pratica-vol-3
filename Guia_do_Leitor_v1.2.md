@@ -29,3 +29,6 @@ Versões registradas: Protégé 5.6.9, HermiT 1.4.3, ELK 0.6.0 e Widoco 1.4. Ver
 ### Licenças e versões
 Consulte a licença indicada para cada recurso e as atribuições de terceiros. Use o DOI para identificar a versão depositada e preserve os arquivos originais. Consulte as orientações incluídas nos ZIPs.
 
+### Atualização dos materiais digitais v1.2 (21/12/2026)
+
+O PDF anterior permanece como referência dos percursos. O DOI geral é https://doi.org/10.5281/zenodo.25123735. Os Pacotes 1 e 2 continuam v1.0; nesta distribuição, o Pacote 3 passa a v1.2. Consulte nele o diretório Aplicacao_PRONTO: especificação preenchida (C1), registro de aquisição e ficha de definição preenchidos (C2), registro argumentativo e rastreabilidade (C3), relatório de compromissos preenchido (C4). Use o catálogo QC e o OWL existente para recuperar os vínculos. Não há resultados novos de entrevistas ou reasoner.
