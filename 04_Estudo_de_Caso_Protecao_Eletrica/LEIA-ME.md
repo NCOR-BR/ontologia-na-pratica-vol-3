@@ -1,4 +1,4 @@
-# Estudo de caso — proteção elétrica (acervo v1.1)
+# Estudo de caso — proteção elétrica (acervo v1.2)
 Capítulos 14–16 da edição compacta (17–19 da edição integral v0.7). Estudo inspirado em projeto anterior, modificado e complementado para fins didáticos. A governança é discutida no Capítulo 17 compacto.
 
 ## Arquivos OWL
@@ -17,3 +17,13 @@ O catálogo QC segue o Quadro 14.1; resultados e limites no Capítulo 16. A conf
 - [Cenário ampliado](Cenarios_de_Teste/protecao-eletrica-teste-01.owl)
 - [Cenário inicial reconstruído](Cenarios_de_Teste/protecao-eletrica-teste-01-inicial-corrigido-reconstruido.owl)
 - [Questões](Questoes_de_Competencia/Questoes_de_Competencia.md)
+
+## Aplicação da metodologia — exemplos preenchidos (v1.2)
+
+- C1 — [Especificação preenchida](Aplicacao_PRONTO/C1_Especificacao_Protecao_Eletrica_v1.0.md)
+- C2 — [Registro de aquisição preenchido (seis evidências e ficha individual)](Aplicacao_PRONTO/C2_Registro_Aquisicao_Preenchido_v1.0.xlsx)
+- C2 — [Ficha de avaliação da definição do disjuntor](Aplicacao_PRONTO/C2_Ficha_Definicao_Disjuntor_v1.0.docx)
+- C3 — [Registro argumentativo e matriz de rastreabilidade (três decisões)](Aplicacao_PRONTO/C3_Registro_Argumentativo_e_Rastreabilidade_v1.0.md)
+- C4 — [Relatório de compromissos ontológicos (duas fichas)](Aplicacao_PRONTO/C4_Relatorio_Compromissos_Preenchido_v1.0.docx)
+
+Os seis modelos genéricos continuam disponíveis no acervo de instrumentos metodológicos. Os exemplos são retrospectivos, baseados no livro e nos arquivos publicados; não há novas entrevistas, testes ou validação externa.
